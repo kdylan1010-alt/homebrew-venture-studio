@@ -1,6 +1,6 @@
 cask "clausereturn" do
-  version "2026.11.29"
-  sha256 "382ca93057dbb5456e942f1d9cca12c6c70e59c4fa5ecf3313a0db43b3e6d115"
+  version "2026.11.30"
+  sha256 "1ffbd4ea60e699e8318456453752dc77d0a65879c5ad34acf0df8c685c3bacbe"
 
   url "https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clause-return/ClauseReturn.dmg",
       verified: "github.com/kdylan1010-alt/venture-studio-portfolio/"
