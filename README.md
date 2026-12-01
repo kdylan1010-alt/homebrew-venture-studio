@@ -9,6 +9,7 @@ brew install --cask <name>
 
 | cask | app | what it does |
 |---|---|---|
+| `cluecustody` | ClueCustody | Clue Custody: a native Mac mystery-construction game for parents sharing twenty-minute |
 | `clausereturn` | ClauseReturn | Clause Return: Interrupt a queued spoken message to correct one detail |
 | `sharedreach` | SharedReach | Shared Reach: Two people separately trace comfortable seated reaches; the Mac invents |
 | `silkplay` | Silkplay | A tabletop wave playground for curious families, students and adults on Mac |
@@ -48,7 +49,6 @@ brew install --cask <name>
 | `vendor1099copilot` | Vendor1099Copilot | Vendor 1099 Threshold Copilot: a native macOS desktop app for SMB owners, bookkeepers |
 | `evidencepack` | EvidencePack | Accessibility Evidence Pack for SaaS teams, agencies, and digital product owners shipping |
 | `airgapredactionworkbench` | AirgapRedactionWorkbench | Air-gapped Redaction Workbench: target users are law firms, compliance teams |
-| `contractdriftfinder` | ContractDriftFinder | A native macOS app for SMB owners, ops managers, and freelancers that opens PDFs locally |
 
 Every app is ad-hoc signed rather than notarised, so macOS blocks it on first
 launch: right-click → Open → confirm, once. Source and full build history:
