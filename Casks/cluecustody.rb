@@ -1,6 +1,6 @@
 cask "cluecustody" do
-  version "2026.12.02"
-  sha256 "8cddefe4b714ca421610274977533a2805a98cbabddd7e9364901b7ff2ae20fc"
+  version "2026.12.03"
+  sha256 "d5a78d8fac132973f39d894f3f03b3d282399ab3707236889b45898be7af2de2"
 
   url "https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clue-custody/ClueCustody.dmg",
       verified: "github.com/kdylan1010-alt/venture-studio-portfolio/"
