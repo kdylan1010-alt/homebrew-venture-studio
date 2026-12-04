@@ -9,7 +9,7 @@ brew install --cask <name>
 
 | cask | app | what it does |
 |---|---|---|
-| `cluecustody` | ClueCustody | Clue Custody: a native Mac mystery-construction game for parents sharing twenty-minute |
+| `cluecustody` | ClueCustody | Clue Custody: Your child constructs a tiny mystery |
 | `clausereturn` | ClauseReturn | Clause Return: Interrupt a queued spoken message to correct one detail |
 | `sharedreach` | SharedReach | Shared Reach: Two people separately trace comfortable seated reaches; the Mac invents |
 | `silkplay` | Silkplay | A tabletop wave playground for curious families, students and adults on Mac |
