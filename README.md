@@ -9,6 +9,7 @@ brew install --cask <name>
 
 | cask | app | what it does |
 |---|---|---|
+| `warprescue` | WarpRescue | Warp Rescue helps beginner rigid-heddle weavers who notice a threading error after |
 | `cluecustody` | ClueCustody | Clue Custody: Your child constructs a tiny mystery |
 | `clausereturn` | ClauseReturn | Clause Return: Interrupt a queued spoken message to correct one detail |
 | `sharedreach` | SharedReach | Shared Reach: Two people separately trace comfortable seated reaches; the Mac invents |
@@ -48,7 +49,6 @@ brew install --cask <name>
 | `tariffdriftdesk` | TariffDriftDesk | Tariff Drift Desk for small importers, e-commerce operators, and customs-broker-adjacent |
 | `vendor1099copilot` | Vendor1099Copilot | Vendor 1099 Threshold Copilot: a native macOS desktop app for SMB owners, bookkeepers |
 | `evidencepack` | EvidencePack | Accessibility Evidence Pack for SaaS teams, agencies, and digital product owners shipping |
-| `airgapredactionworkbench` | AirgapRedactionWorkbench | Air-gapped Redaction Workbench: target users are law firms, compliance teams |
 
 Every app is ad-hoc signed rather than notarised, so macOS blocks it on first
 launch: right-click → Open → confirm, once. Source and full build history:
