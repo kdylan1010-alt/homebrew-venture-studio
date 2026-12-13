@@ -9,7 +9,7 @@ brew install --cask <name>
 
 | cask | app | what it does |
 |---|---|---|
-| `warprescue` | WarpRescue | Warp Rescue: Beginner rigid-heddle weavers who discover one wrongly threaded warp after |
+| `warprescue` | WarpRescue | Warp Rescue: Enter one wrongly threaded warp and your intended motif |
 | `cluecustody` | ClueCustody | Clue Custody: Your child constructs a tiny mystery |
 | `clausereturn` | ClauseReturn | Clause Return: Interrupt a queued spoken message to correct one detail |
 | `sharedreach` | SharedReach | Shared Reach: Two people separately trace comfortable seated reaches; the Mac invents |

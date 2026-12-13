@@ -1,11 +1,11 @@
 cask "warprescue" do
-  version "2026.12.11"
-  sha256 "8fa79370cdc41f78e3b642011232c01ab3f9cfee6fcdc11dad1d5888d31f039a"
+  version "2026.12.13"
+  sha256 "493561a6ad6ea906db7b32ef225c3651aa089fc667296128128e393302d7df42"
 
   url "https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/warp-rescue/WarpRescue.dmg",
       verified: "github.com/kdylan1010-alt/venture-studio-portfolio/"
   name "WarpRescue"
-  desc "Warp Rescue: Beginner rigid-heddle weavers who discover one wrongly"
+  desc "Warp Rescue: Enter one wrongly threaded warp and your intended motif"
   homepage "https://github.com/kdylan1010-alt/venture-studio-portfolio"
 
   app "WarpRescue.app"
