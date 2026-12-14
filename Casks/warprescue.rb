@@ -1,6 +1,6 @@
 cask "warprescue" do
-  version "2026.12.13"
-  sha256 "493561a6ad6ea906db7b32ef225c3651aa089fc667296128128e393302d7df42"
+  version "2026.12.14"
+  sha256 "3e0a6d2fc16bf2de5b4cfa4176914ad691fcacbb34603a11ff6e4360e39b319c"
 
   url "https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/warp-rescue/WarpRescue.dmg",
       verified: "github.com/kdylan1010-alt/venture-studio-portfolio/"
